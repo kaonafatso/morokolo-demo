@@ -114,19 +114,6 @@ input, select, textarea { font: inherit; color: inherit; }
   color: #fff;
   border-radius: 0 0 var(--r-sm) 0;
 }
-
-/* Demo preview ribbon (demo build only) */
-.demo-banner {
-  position: relative;
-  z-index: 60;
-  background: var(--accent);
-  color: var(--on-accent);
-  text-align: center;
-  font-size: .82rem;
-  font-weight: 600;
-  letter-spacing: .02em;
-  padding: 7px 16px;
-}
 .skip-link:focus { left: 0; }
 
 /* ---------- 3. Layout ---------- */
