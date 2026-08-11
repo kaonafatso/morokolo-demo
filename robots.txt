@@ -1,0 +1,5 @@
+# ✏️ Before going live: replace the Sitemap URL with your real domain.
+User-agent: *
+Allow: /
+
+Sitemap: https://morokoloservices.co.za/sitemap.xml
